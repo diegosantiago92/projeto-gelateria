@@ -1,0 +1,81 @@
+.banner_sobre{
+  width: 100%;
+  height: 100vh;
+  background-image: url('/banner-sobre.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+}
+
+.banner_sobre h1{
+  color: #ffffff;
+  text-shadow: 3px 5px 2px #474747;
+  font-size: 6.25rem;
+  align-content: center;
+}
+
+.container_sobre{
+    width: 100%;
+
+}
+.texto_sobre{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 1024px;
+    padding: 100px 20px;
+    text-align: center;
+    margin: 40px auto;
+}
+
+.texto_sobre h2{
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.texto_sobre span{
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.container_imagens {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.box_imagem {
+  flex: 1;
+  max-width: 50%;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagem {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+@media screen and (max-width: 850px){
+  .banner_sobre h1{
+  font-size: 5rem;
+}
+}
+
+@media screen and (max-width: 600px){
+  .banner_sobre h1{
+  font-size: 4.5rem;
+}
+}
+
+@media screen and (max-width: 485px){
+  .banner_sobre h1{
+  font-size: 3rem;
+}
+}
